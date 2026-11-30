@@ -157,7 +157,7 @@ USER QUESTION -----------+
 | Day 2 | LlamaIndex and Haystack | Completed |
 | Day 3 | LangChain and LlamaStack | Completed |
 | Day 4 | Practical Implementation | Completed |
-| Day 5 | Testing and Comparison | Upcoming |
+| Day 5 | Testing and Comparison | Completed |
 | Day 6 | Final Report | Upcoming |
 
 ## 6. Frameworks Under Investigation
