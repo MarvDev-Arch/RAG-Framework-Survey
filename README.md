@@ -665,6 +665,9 @@ The findings will support the final report, framework selection guide and techni
 
 
 
+
+
+
 This survey aims to develop a practical understanding of modern RAG frameworks and their application in AI-powered knowledge retrieval systems.
 
 The research progresses from foundational concepts to framework-specific implementations, comparative testing and final technical recommendations.
