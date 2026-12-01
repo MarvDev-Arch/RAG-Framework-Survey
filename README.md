@@ -659,6 +659,88 @@ All four frameworks successfully completed the document retrieval tests using th
 
 The comparison showed that each framework has a different approach to building RAG applications.
 
+<<<<<<< HEAD
+=======
+The findings will support the final report, framework selection guide and technical recommendations on Day 6.
+
+# Final Project Report
+DAY-6
+## Project Overview
+
+The RAG Framework Survey involved researching, implementing, testing and comparing four Retrieval-Augmented Generation frameworks: LlamaIndex, Haystack, LangChain and LlamaStack.
+
+**Author:** Ifeanyi Marvelous Akpati  
+**GitHub:** MarvDev-Arch  
+**Project Duration:** 25 November – 1 December 2026  
+**Category:** DevOps Engineering Intern
+**Difficulty:** Intermediate  
+**Status:** Completed
+
+## Project Activities
+
+| Day | Activities | Status |
+|---|---|---|
+| Day 1 | Studied RAG fundamentals, architecture and key components. | Completed |
+| Day 2 | Researched and implemented LlamaIndex and Haystack. | Completed |
+| Day 3 | Implemented LangChain and LlamaStack core functionality and tested retrieval and tools. | Completed |
+| Day 4 | Tested all four frameworks using a shared document corpus and common questions. | Completed |
+| Day 5 | Compared frameworks and documented testing results and findings. | Completed |
+| Day 6 | Consolidated documentation and prepared the final project report. | Completed |
+
+## Technologies Used
+
+- Python
+- LlamaIndex
+- Haystack
+- LangChain
+- LlamaStack
+- FAISS
+- Hugging Face
+- Sentence Transformers
+- Git and GitHub
+- VS Code
+
+## Testing Results
+
+All four frameworks successfully retrieved relevant information from the shared document corpus using three common test questions.
+
+The `all-MiniLM-L6-v2` embedding model was used for practical comparisons.
+
+## Key Findings
+
+- LlamaIndex provides document loading, indexing and retrieval components.
+- Haystack supports modular document processing and retrieval pipelines.
+- LangChain provides flexible components for RAG applications and tool integration.
+- LlamaStack provides APIs for managing files, models and vector stores.
+
+## Challenges and Limitations
+
+- Python dependency and package compatibility issues.
+- Framework API and configuration differences.
+- LlamaStack model and vector store configuration.
+- Full LLM answer generation and autonomous agent execution were not completed.
+- Large-scale performance and load testing were outside the project scope.
+
+## Lessons Learned
+
+- Understanding RAG architecture and document retrieval.
+- Working with embedding models and vector databases.
+- Implementing retrieval pipelines across different frameworks.
+- Troubleshooting Python dependencies and configurations.
+- Managing technical documentation with Git and GitHub.
+
+## Conclusion
+
+The project successfully demonstrated the core retrieval capabilities of LlamaIndex, Haystack, LangChain and LlamaStack.
+
+All four frameworks were implemented and tested using a shared document corpus. Their implementation approaches, strengths, limitations and testing results were documented.
+
+**Final Status: Project Completed.**
+
+
+
+
+>>>>>>> 80de968 (Add final project report to README)
 
 
 This survey aims to develop a practical understanding of modern RAG frameworks and their application in AI-powered knowledge retrieval systems.
