@@ -245,7 +245,7 @@ At the end of the six-day survey, this repository will contain:
 
 # Daily Progress and Practical Work
 
-## 11. Day 1 – RAG Fundamentals
+## 11. Day 1 â€“ RAG Fundamentals
 
 **Status:** Completed
 
@@ -261,7 +261,7 @@ Day 1 focused on understanding the core concepts behind Retrieval-Augmented Gene
 
 The purpose of this foundation was to understand how an application can retrieve relevant information from external documents before generating a response.
 
-## 12. Day 2 – LlamaIndex and Haystack
+## 12. Day 2 â€“ LlamaIndex and Haystack
 
 **Date:** 26 November 2026  
 **Status:** Completed
@@ -350,7 +350,7 @@ The applications currently demonstrate document retrieval. Full LLM-based answer
 
 **Day 2 completed successfully.**
 
-## 13. Day 3 – LangChain and LlamaStack
+## 13. Day 3 â€“ LangChain and LlamaStack
 
 **Date:** 27 November 2026  
 **Status:** Completed
@@ -659,8 +659,6 @@ All four frameworks successfully completed the document retrieval tests using th
 
 The comparison showed that each framework has a different approach to building RAG applications.
 
-<<<<<<< HEAD
-=======
 The findings will support the final report, framework selection guide and technical recommendations on Day 6.
 
 # Final Project Report
@@ -671,7 +669,7 @@ The RAG Framework Survey involved researching, implementing, testing and compari
 
 **Author:** Ifeanyi Marvelous Akpati  
 **GitHub:** MarvDev-Arch  
-**Project Duration:** 25 November – 1 December 2026  
+**Project Duration:** 25 November â€“ 1 December 2026  
 **Category:** DevOps Engineering Intern
 **Difficulty:** Intermediate  
 **Status:** Completed
@@ -740,7 +738,6 @@ All four frameworks were implemented and tested using a shared document corpus. 
 
 
 
->>>>>>> 80de968 (Add final project report to README)
 
 
 This survey aims to develop a practical understanding of modern RAG frameworks and their application in AI-powered knowledge retrieval systems.
