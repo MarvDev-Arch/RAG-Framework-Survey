@@ -659,10 +659,10 @@ All four frameworks successfully completed the document retrieval tests using th
 
 The comparison showed that each framework has a different approach to building RAG applications.
 
-Day-6 Final RAG Framework Survey
+**Day-6 Final RAG Framework Survey
 
 RAG Framework Survey – Final Report
-
+**
 Author: Ifeanyi Marvelous Akpati
 GitHub: MarvDev-Arch
 Project Start Date: 25 November 2026
