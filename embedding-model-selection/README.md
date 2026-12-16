@@ -1,3 +1,13 @@
+# Embedding Model Selection
+
+## Project Overview
+
+This project explores different embedding models and evaluates their suitability for Retrieval-Augmented Generation (RAG) applications.
+
+The research compares BGE, E5, Cohere, OpenAI, Voyage AI and Jina AI, focusing on retrieval quality, cost, performance, multilingual support and deployment options.
+
+---
+
 # Day 1 – Embedding Fundamentals and Practical Experiment
 
 ## Objective
@@ -49,34 +59,12 @@ The two Kubernetes-related sentences recorded a similarity score of 0.9414, show
 - Generating 384-dimensional text vectors.
 - Comparing sentence similarity using cosine similarity.
 
-
-
 ## Screenshots
 
-<img width="1917" height="1077" alt="embedding-model-selection_screenshots_day1_project_structure" src="https://github.com/user-attachments/assets/45e2f452-77b1-434c-8ff0-36970ee697f0" />
-embedding-model-selection_screenshots_day1_project_structure
-
-<img width="1572" height="718" alt="python -m pip install numpy pandas scikit" src="https://github.com/user-attachments/assets/dfa127cd-54d0-4c07-91fd-429ef3e4819a" />
-
-python -m pip install numpy pandas scikit
-<img width="1572" height="722" alt="python -m pip install sentence-transformers" src="https://github.com/user-attachments/assets/3b9cb490-0650-41c2-89ca-3d374a9461a7" />
-python -m pip install sentence-transformers
-
-<img width="1916" height="1077" alt="screenshots_day1_bge-embedding-results" src="https://github.com/user-attachments/assets/5e5df3c4-b4ee-408b-a19b-e623ea82044d" />
-screenshots_day1_bge-embedding-results
-
-<img width="1917" height="1077" alt="screenshots_day1_dependencies-installed" src="https://github.com/user-attachments/assets/e4517e6a-f95d-4c68-83ce-43e3365f929d" />
-screenshots_day1_dependencies-installed
-
-<img width="1567" height="720" alt="transformers" src="https://github.com/user-attachments/assets/413429ee-8461-48ad-923e-ea4dfa442c58" />
-
-transformers
-
-
-
+Day 1 practical implementation and project setup screenshots are available in the `screenshots/day1/` directory.
 
 ## Conclusion
 
 Day 1 provided practical experience with embedding models. I successfully loaded BGE-small-en-v1.5, converted sample sentences into vectors and compared their semantic similarity.
 
-This provides the foundation for researching and benchmarking BGE, E5, Cohere, OpenAI, Voyage and Jina embedding models.
+This provides the foundation for researching and benchmarking different embedding
