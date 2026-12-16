@@ -136,3 +136,11 @@ Specifications:
 - Supports multilingual embedding tasks.
 - MTEB English score: 62.3.
 - API pricing: $0.02
+  
+<img width="1917" height="1072" alt="day2-model-comparison" src="https://github.com/user-attachments/assets/b915006d-3c24-403f-abff-70703dccaa9e" />
+
+
+<img width="1917" height="1065" alt="day2-model-research" src="https://github.com/user-attachments/assets/89d685a5-d257-43c1-ab29-4eb7603b0c6b" />
+
+
+
