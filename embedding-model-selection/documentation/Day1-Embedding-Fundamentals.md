@@ -57,13 +57,17 @@ The two Kubernetes-related sentences recorded a similarity score of 0.9414, show
 embedding-model-selection_screenshots_day1_project_structure
 
 <img width="1572" height="718" alt="python -m pip install numpy pandas scikit" src="https://github.com/user-attachments/assets/dfa127cd-54d0-4c07-91fd-429ef3e4819a" />
+
 python -m pip install numpy pandas scikit
 <img width="1572" height="722" alt="python -m pip install sentence-transformers" src="https://github.com/user-attachments/assets/3b9cb490-0650-41c2-89ca-3d374a9461a7" />
 python -m pip install sentence-transformers
+
 <img width="1916" height="1077" alt="screenshots_day1_bge-embedding-results" src="https://github.com/user-attachments/assets/5e5df3c4-b4ee-408b-a19b-e623ea82044d" />
 screenshots_day1_bge-embedding-results
+
 <img width="1917" height="1077" alt="screenshots_day1_dependencies-installed" src="https://github.com/user-attachments/assets/e4517e6a-f95d-4c68-83ce-43e3365f929d" />
 screenshots_day1_dependencies-installed
+
 <img width="1567" height="720" alt="transformers" src="https://github.com/user-attachments/assets/413429ee-8461-48ad-923e-ea4dfa442c58" />
 
 transformers
