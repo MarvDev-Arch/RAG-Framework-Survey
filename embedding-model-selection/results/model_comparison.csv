@@ -1,0 +1,9 @@
+metric,BGE,Cohere
+Model,BAAI/bge-small-en-v1.5,embed-v4.0
+Documents,15,15
+Queries,15,15
+Recall@5,1.0,1.0
+Document embedding time (seconds),0.542,3.2191
+Query embedding time (seconds),0.2051,0.7884
+Retrieval time (seconds),0.0375,0.0284
+Hosting,Local,Cloud API

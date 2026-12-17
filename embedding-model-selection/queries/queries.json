@@ -1,0 +1,17 @@
+[
+  {"id": "Q01", "text": "How can I automate the deployment and scaling of containers?", "relevant_doc_ids": ["DOC001"]},
+  {"id": "Q02", "text": "What tool packages applications into portable containers?", "relevant_doc_ids": ["DOC002"]},
+  {"id": "Q03", "text": "Which tool provisions cloud infrastructure using configuration files?", "relevant_doc_ids": ["DOC003"]},
+  {"id": "Q04", "text": "What automation server can build, test, and deploy applications?", "relevant_doc_ids": ["DOC004"]},
+  {"id": "Q05", "text": "Which monitoring system collects time-series metrics?", "relevant_doc_ids": ["DOC005"]},
+  {"id": "Q06", "text": "What platform creates dashboards from Prometheus metrics?", "relevant_doc_ids": ["DOC006"]},
+  {"id": "Q07", "text": "How do I create a virtual server on AWS?", "relevant_doc_ids": ["DOC007"]},
+  {"id": "Q08", "text": "What Azure service provides Windows and Linux virtual servers?", "relevant_doc_ids": ["DOC008"]},
+  {"id": "Q09", "text": "How can I create an isolated cloud network with subnets?", "relevant_doc_ids": ["DOC009"]},
+  {"id": "Q10", "text": "Which GitHub feature automates workflows when code is pushed?", "relevant_doc_ids": ["DOC010"]},
+  {"id": "Q11", "text": "How does RAG retrieve documents to provide context to an AI model?", "relevant_doc_ids": ["DOC011"]},
+  {"id": "Q12", "text": "How is text converted into numerical vectors for semantic similarity?", "relevant_doc_ids": ["DOC012"]},
+  {"id": "Q13", "text": "Where can I store embeddings for similarity searches?", "relevant_doc_ids": ["DOC013"]},
+  {"id": "Q14", "text": "Which scripting language is commonly used to automate Linux tasks?", "relevant_doc_ids": ["DOC014"]},
+  {"id": "Q15", "text": "What component handles API routing, authentication, and rate limiting?", "relevant_doc_ids": ["DOC015"]}
+]

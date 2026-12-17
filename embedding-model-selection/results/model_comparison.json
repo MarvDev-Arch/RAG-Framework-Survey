@@ -1,0 +1,42 @@
+[
+    {
+        "metric": "Model",
+        "BGE": "BAAI/bge-small-en-v1.5",
+        "Cohere": "embed-v4.0"
+    },
+    {
+        "metric": "Documents",
+        "BGE": 15,
+        "Cohere": 15
+    },
+    {
+        "metric": "Queries",
+        "BGE": 15,
+        "Cohere": 15
+    },
+    {
+        "metric": "Recall@5",
+        "BGE": 1.0,
+        "Cohere": 1.0
+    },
+    {
+        "metric": "Document embedding time (seconds)",
+        "BGE": 0.542,
+        "Cohere": 3.2191
+    },
+    {
+        "metric": "Query embedding time (seconds)",
+        "BGE": 0.2051,
+        "Cohere": 0.7884
+    },
+    {
+        "metric": "Retrieval time (seconds)",
+        "BGE": 0.0375,
+        "Cohere": 0.0284
+    },
+    {
+        "metric": "Hosting",
+        "BGE": "Local",
+        "Cohere": "Cloud API"
+    }
+]

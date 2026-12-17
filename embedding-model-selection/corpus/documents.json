@@ -1,0 +1,62 @@
+[
+  {
+    "id": "DOC001",
+    "content": "Kubernetes is a container orchestration platform used to deploy, manage, and scale containerized applications. It supports automated scheduling, service discovery, load balancing, and self-healing."
+  },
+  {
+    "id": "DOC002",
+    "content": "Docker is a containerization platform that packages applications and their dependencies into portable containers. Docker images are used to create consistent environments across development and production."
+  },
+  {
+    "id": "DOC003",
+    "content": "Terraform is an Infrastructure as Code tool used to provision and manage cloud resources. It uses configuration files to define infrastructure and supports providers such as AWS, Azure, and Google Cloud."
+  },
+  {
+    "id": "DOC004",
+    "content": "Jenkins is an automation server commonly used for continuous integration and continuous delivery. It runs pipelines that automate building, testing, and deploying software."
+  },
+  {
+    "id": "DOC005",
+    "content": "Prometheus is an open-source monitoring system that collects and stores time-series metrics. It is commonly used to monitor application and infrastructure performance."
+  },
+  {
+    "id": "DOC006",
+    "content": "Grafana is an observability and visualization platform used to create dashboards from monitoring data. It integrates with Prometheus and other data sources to display metrics."
+  },
+  {
+    "id": "DOC007",
+    "content": "Amazon EC2 provides scalable virtual servers in the AWS cloud. Users can select instance types, configure storage, and control networking for their workloads."
+  },
+  {
+    "id": "DOC008",
+    "content": "Azure Virtual Machines provide on-demand computing resources in Microsoft Azure. They allow users to deploy Windows or Linux servers and configure CPU, memory, storage, and networking."
+  },
+  {
+    "id": "DOC009",
+    "content": "A Virtual Private Cloud provides an isolated network environment in a cloud platform. It allows administrators to configure subnets, route tables, gateways, and network security."
+  },
+  {
+    "id": "DOC010",
+    "content": "GitHub Actions is a CI/CD automation platform that runs workflows based on repository events. It can automate software testing, building, and deployment whenever developers push changes."
+  },
+  {
+    "id": "DOC011",
+    "content": "Retrieval-Augmented Generation combines information retrieval with large language models. It retrieves relevant documents from a knowledge source and provides them as context for generating answers."
+  },
+  {
+    "id": "DOC012",
+    "content": "Text embeddings convert text into numerical vectors that represent semantic meaning. Similarity between vectors can be measured using cosine similarity to retrieve related documents."
+  },
+  {
+    "id": "DOC013",
+    "content": "A vector database stores and searches high-dimensional vector embeddings. It supports similarity search and is commonly used in semantic search and RAG applications."
+  },
+  {
+    "id": "DOC014",
+    "content": "Bash is a command-line shell and scripting language commonly used on Linux systems. It helps automate repetitive administration tasks, file operations, and deployment processes."
+  },
+  {
+    "id": "DOC015",
+    "content": "An API gateway manages requests between clients and backend services. It can provide routing, authentication, rate limiting, and centralized API management."
+  }
+]

@@ -1,0 +1,238 @@
+{
+    "model": "embed-v4.0",
+    "provider": "Cohere",
+    "total_documents": 15,
+    "total_queries": 15,
+    "top_k": 5,
+    "average_recall_at_5": 1.0,
+    "document_embedding_time_seconds": 3.2191,
+    "query_embedding_time_seconds": 0.7884,
+    "retrieval_time_seconds": 0.0284,
+    "results": [
+        {
+            "query_id": "Q01",
+            "query": "How can I automate the deployment and scaling of containers?",
+            "relevant_documents": [
+                "DOC001"
+            ],
+            "retrieved_documents": [
+                "DOC001",
+                "DOC002",
+                "DOC007",
+                "DOC004",
+                "DOC014"
+            ],
+            "recall_at_5": 1.0
+        },
+        {
+            "query_id": "Q02",
+            "query": "What tool packages applications into portable containers?",
+            "relevant_documents": [
+                "DOC002"
+            ],
+            "retrieved_documents": [
+                "DOC002",
+                "DOC001",
+                "DOC014",
+                "DOC003",
+                "DOC004"
+            ],
+            "recall_at_5": 1.0
+        },
+        {
+            "query_id": "Q03",
+            "query": "Which tool provisions cloud infrastructure using configuration files?",
+            "relevant_documents": [
+                "DOC003"
+            ],
+            "retrieved_documents": [
+                "DOC003",
+                "DOC007",
+                "DOC004",
+                "DOC009",
+                "DOC001"
+            ],
+            "recall_at_5": 1.0
+        },
+        {
+            "query_id": "Q04",
+            "query": "What automation server can build, test, and deploy applications?",
+            "relevant_documents": [
+                "DOC004"
+            ],
+            "retrieved_documents": [
+                "DOC004",
+                "DOC010",
+                "DOC001",
+                "DOC007",
+                "DOC008"
+            ],
+            "recall_at_5": 1.0
+        },
+        {
+            "query_id": "Q05",
+            "query": "Which monitoring system collects time-series metrics?",
+            "relevant_documents": [
+                "DOC005"
+            ],
+            "retrieved_documents": [
+                "DOC005",
+                "DOC006",
+                "DOC001",
+                "DOC007",
+                "DOC004"
+            ],
+            "recall_at_5": 1.0
+        },
+        {
+            "query_id": "Q06",
+            "query": "What platform creates dashboards from Prometheus metrics?",
+            "relevant_documents": [
+                "DOC006"
+            ],
+            "retrieved_documents": [
+                "DOC006",
+                "DOC005",
+                "DOC001",
+                "DOC002",
+                "DOC010"
+            ],
+            "recall_at_5": 1.0
+        },
+        {
+            "query_id": "Q07",
+            "query": "How do I create a virtual server on AWS?",
+            "relevant_documents": [
+                "DOC007"
+            ],
+            "retrieved_documents": [
+                "DOC007",
+                "DOC008",
+                "DOC009",
+                "DOC001",
+                "DOC003"
+            ],
+            "recall_at_5": 1.0
+        },
+        {
+            "query_id": "Q08",
+            "query": "What Azure service provides Windows and Linux virtual servers?",
+            "relevant_documents": [
+                "DOC008"
+            ],
+            "retrieved_documents": [
+                "DOC008",
+                "DOC007",
+                "DOC009",
+                "DOC001",
+                "DOC003"
+            ],
+            "recall_at_5": 1.0
+        },
+        {
+            "query_id": "Q09",
+            "query": "How can I create an isolated cloud network with subnets?",
+            "relevant_documents": [
+                "DOC009"
+            ],
+            "retrieved_documents": [
+                "DOC009",
+                "DOC007",
+                "DOC003",
+                "DOC008",
+                "DOC001"
+            ],
+            "recall_at_5": 1.0
+        },
+        {
+            "query_id": "Q10",
+            "query": "Which GitHub feature automates workflows when code is pushed?",
+            "relevant_documents": [
+                "DOC010"
+            ],
+            "retrieved_documents": [
+                "DOC010",
+                "DOC004",
+                "DOC003",
+                "DOC014",
+                "DOC001"
+            ],
+            "recall_at_5": 1.0
+        },
+        {
+            "query_id": "Q11",
+            "query": "How does RAG retrieve documents to provide context to an AI model?",
+            "relevant_documents": [
+                "DOC011"
+            ],
+            "retrieved_documents": [
+                "DOC011",
+                "DOC013",
+                "DOC012",
+                "DOC015",
+                "DOC001"
+            ],
+            "recall_at_5": 1.0
+        },
+        {
+            "query_id": "Q12",
+            "query": "How is text converted into numerical vectors for semantic similarity?",
+            "relevant_documents": [
+                "DOC012"
+            ],
+            "retrieved_documents": [
+                "DOC012",
+                "DOC013",
+                "DOC011",
+                "DOC005",
+                "DOC003"
+            ],
+            "recall_at_5": 1.0
+        },
+        {
+            "query_id": "Q13",
+            "query": "Where can I store embeddings for similarity searches?",
+            "relevant_documents": [
+                "DOC013"
+            ],
+            "retrieved_documents": [
+                "DOC012",
+                "DOC013",
+                "DOC005",
+                "DOC007",
+                "DOC011"
+            ],
+            "recall_at_5": 1.0
+        },
+        {
+            "query_id": "Q14",
+            "query": "Which scripting language is commonly used to automate Linux tasks?",
+            "relevant_documents": [
+                "DOC014"
+            ],
+            "retrieved_documents": [
+                "DOC014",
+                "DOC004",
+                "DOC001",
+                "DOC005",
+                "DOC003"
+            ],
+            "recall_at_5": 1.0
+        },
+        {
+            "query_id": "Q15",
+            "query": "What component handles API routing, authentication, and rate limiting?",
+            "relevant_documents": [
+                "DOC015"
+            ],
+            "retrieved_documents": [
+                "DOC015",
+                "DOC001",
+                "DOC005",
+                "DOC007",
+                "DOC004"
+            ],
+            "recall_at_5": 1.0
+        }
+    ]
+}
