@@ -68,3 +68,153 @@ Day 1 practical implementation and project setup screenshots are available in th
 Day 1 provided practical experience with embedding models. I successfully loaded BGE-small-en-v1.5, converted sample sentences into vectors and compared their semantic similarity.
 
 This provides the foundation for researching and benchmarking different embedding
+
+
+
+
+
+# Day 2 – Embedding Model Comparison
+
+## 1. Objective
+
+The objective of this research is to compare six embedding model providers: BGE, E5, Cohere, OpenAI, Voyage AI and Jina AI.
+
+The comparison focuses on embedding dimensions, maximum input length, multilingual support, benchmark performance, pricing and deployment options.
+
+The goal is to understand the strengths and limitations of each model and identify which models are suitable for different RAG applications.
+
+## 2. What is MTEB?
+
+MTEB stands for Massive Text Embedding Benchmark.
+
+It is a benchmark used to evaluate embedding models across different natural language processing tasks, including:
+
+- Text retrieval
+- Classification
+- Clustering
+- Reranking
+- Semantic textual similarity
+
+MTEB helps developers compare embedding models using standard evaluation datasets.
+
+A higher score generally indicates better performance across the evaluated tasks. However, an overall MTEB score does not necessarily mean a model will perform best for every RAG application.
+
+For this project, retrieval performance is particularly important because the main objective is to retrieve relevant documents based on user queries.
+
+## 3. Feature Comparison Matrix
+
+The following table compares the selected model versions.
+
+| Feature | BGE | E5 | Cohere | OpenAI | Voyage | Jina |
+|---|---|---|---|---|---|---|
+| Selected model | bge-small-en-v1.5 | multilingual-e5-base | embed-v5.0-pro | text-embedding-3-small | voyage-4-large | jina-embeddings-v3 |
+| Dimensions | 384 | 768 | 2048 default | 1536 | 1024 default | 1024 |
+| Maximum input | 512 tokens | 512 tokens | 128K tokens | 8192 tokens | 32K tokens | 8192 tokens |
+| Multilingual | English-focused | 100 languages | 100+ languages | Multilingual | Multilingual | 89 languages |
+| MTEB score | 62.17 | Not verified | Not verified | 62.3 | Not verified | 65.52 |
+| Price per 1M tokens | Free locally | Free locally | Verify current pricing | $0.02 | $0.12 | Verify current pricing |
+| Self-hosting | Yes | Yes | Dedicated deployment options; no public weights | No | No for selected model | Yes, subject to licence |
+
+**Benchmark note:** The BGE, OpenAI and Jina figures are reported English MTEB averages from their respective published evaluations. They are not necessarily from identical benchmark versions or evaluation settings. The missing scores have been left unverified rather than estimated.
+
+**Pricing note:** Local inference for open-weight models has no API token charge, but computing infrastructure, electricity, storage and maintenance still have costs.
+
+## 4. Individual Model Findings
+
+### 4.1 BGE – BAAI
+
+Selected model: `BAAI/bge-small-en-v1.5`
+
+Specifications:
+
+- Embedding dimension: 384.
+- Maximum sequence length: 512 tokens.
+- Language support: English-focused.
+- MTEB English average: 62.17.
+- MTEB retrieval score: 51.68.
+- Open-weight model.
+- Can be downloaded and run locally.
+
+Advantages:
+
+- Free local inference.
+- Lightweight compared with larger embedding models.
+- Suitable for small and medium-sized retrieval experiments.
+- Does not require a paid embedding API.
+
+Limitations:
+
+- Limited input length.
+- English-focused.
+- Requires local computing resources.
+
+### 4.2 E5 – Microsoft Research
+
+Selected model: `intfloat/multilingual-e5-base`
+
+Specifications:
+
+- Embedding dimension: 768.
+- Maximum sequence length: 512 tokens.
+- Supports approximately 100 languages.
+- Open-weight model.
+- MIT licence.
+- Can run locally using Sentence Transformers.
+
+Advantages:
+
+- Good multilingual support.
+- Can be self-hosted.
+- Useful for multilingual search and document retrieval.
+- Suitable for experimentation without API charges.
+
+Limitations:
+
+- Shorter input length.
+- Requires the correct `query:` and `passage:` prefixes for retrieval tasks.
+- Requires local computing resources.
+
+### 4.3 Cohere
+
+Selected model: `embed-v5.0-pro`
+
+Specifications:
+
+- Default embedding dimension: 2048.
+- Supports configurable dimensions: 256, 512, 768, 1024, 1536 and 2048.
+- Maximum context length: 128K tokens.
+- Supports more than 100 languages.
+- Supports text, images and mixed text-and-image inputs.
+- Available through Cohere API and dedicated deployment options.
+
+Advantages:
+
+- Long context window.
+- Multilingual and multimodal support.
+- Designed for enterprise retrieval.
+- High-quality retrieval is a primary focus of the Pro variant.
+
+Limitations:
+
+- API usage may incur costs.
+- Model weights are not publicly downloadable.
+- Dedicated deployment options require additional infrastructure arrangements.
+
+### 4.4 OpenAI
+
+Selected model: `text-embedding-3-small`
+
+Specifications:
+
+- Default embedding dimension: 1536.
+- Maximum input length: 8192 tokens.
+- Supports multilingual embedding tasks.
+- MTEB English score: 62.3.
+- API pricing: $0.02
+  
+<img width="1917" height="1072" alt="day2-model-comparison" src="https://github.com/user-attachments/assets/b915006d-3c24-403f-abff-70703dccaa9e" />
+
+
+<img width="1917" height="1065" alt="day2-model-research" src="https://github.com/user-attachments/assets/89d685a5-d257-43c1-ab29-4eb7603b0c6b" />
+
+
