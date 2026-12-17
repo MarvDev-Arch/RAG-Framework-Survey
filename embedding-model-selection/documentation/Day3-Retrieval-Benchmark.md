@@ -1,4 +1,4 @@
-# Day 3 – Practical Embedding Retrieval Benchmark
+# Day 3 â€“ Practical Embedding Retrieval Benchmark
 
 ## 1. Objective
 
@@ -75,6 +75,32 @@ A larger dataset with more challenging queries will be required for a stronger e
 - results/model_comparison.json
 - results/model_comparison.csv
 - tests/test_retrieval_benchmark.py
+
+
+
+screenshots documentation
+
+
+<img width="1917" height="1077" alt="embedding-model-selection_screenshots_day3_bge-benchmark-results" src="https://github.com/user-attachments/assets/a9204d52-d917-474a-a2ad-a74cff19b9f7" />
+embedding-model-selection_screenshots_day3_bge-benchmark-results
+
+<img width="1917" height="1077" alt="embedding-model-selection_screenshots_day3_cohere-benchmark-results" src="https://github.com/user-attachments/assets/37a6de93-6c7a-4010-9fa6-faa25a95692a" />
+embedding-model-selection_screenshots_day3_cohere-benchmark-results
+
+<img width="1917" height="1077" alt="embedding-model-selection_screenshots_day3_cohere-installation" src="https://github.com/user-attachments/assets/c7a428af-1ed8-46b8-b342-803ecb1322f7" />
+embedding-model-selection_screenshots_day3_cohere-installation
+
+<img width="1917" height="1077" alt="embedding-model-selection_screenshots_day3_model-comparison" src="https://github.com/user-attachments/assets/2dda9414-6e64-4b9a-8402-38409bfffba7" />
+embedding-model-selection_screenshots_day3_model-comparison
+
+<img width="1917" height="1077" alt="embedding-model-selection_screenshots_day3_pytest-results" src="https://github.com/user-attachments/assets/61d3b31b-9ff3-419e-9c93-124b4f2ae113" />
+embedding-model-selection_screenshots_day3_pytest-results
+
+<img width="1917" height="1077" alt="embedding-model-selection_screenshots_day3_pytest-results png1" src="https://github.com/user-attachments/assets/d8f01d93-36a0-4277-b3d5-b7a4e6534b38" />
+
+embedding-model-selection_screenshots_day3_pytest-results.png1
+
+
 
 ## 10. Status
 
