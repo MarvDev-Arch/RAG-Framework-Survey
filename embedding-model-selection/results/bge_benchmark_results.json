@@ -4,9 +4,9 @@
     "total_queries": 15,
     "top_k": 5,
     "average_recall_at_5": 1.0,
-    "document_embedding_time_seconds": 0.542,
-    "query_embedding_time_seconds": 0.2051,
-    "retrieval_time_seconds": 0.0375,
+    "document_embedding_time_seconds": 0.5991,
+    "query_embedding_time_seconds": 0.3033,
+    "retrieval_time_seconds": 0.0592,
     "results": [
         {
             "query_id": "Q01",
