@@ -10,7 +10,7 @@
 
 \*\*Embedding Model:\*\* BAAI/bge-small-en-v1.5  
 
-\*\*Status:\*\* In Progress
+\*\*Status:\*\* completed
 
 
 
@@ -199,6 +199,23 @@ Evidence will include:
 \- Implement the hosted Cohere retrieval pipeline.
 
 \- Compare local and hosted embedding performance.
+
+
+
+
+
+
+screenshots
+
+<img width="1917" height="1077" alt="day4-bge-embedding-script-inspection png" src="https://github.com/user-attachments/assets/4163ba16-def6-4ad3-8dc3-7f623dcf56dd" />
+day4-bge-embedding-script-inspection.png.
+
+<img width="1917" height="1077" alt="Day4-Embedding-Pipeline-Benchmark-Results" src="https://github.com/user-attachments/assets/f542dfce-8c8c-4991-a2b1-86dcb87235e8" />
+Day4-Embedding-Pipeline-Benchmark-Results
+<img width="1917" height="1077" alt="Day4-Embedding-Pipeline-Implementation" src="https://github.com/user-attachments/assets/1cf4d451-0954-422f-8ecb-a95496ce9112" />
+Day4-Embedding-Pipeline-Implementation
+
+
 
 
 
