@@ -333,209 +333,96 @@ Day 3 practical benchmark and documentation prepared.
 
 
 
-\# Day 4: Practical Embedding Pipeline Implementation
+# Day 4 – Embedding Pipeline Implementation
 
+**Project:** Embedding Model Selection  
+**Author:** Ifeanyi Marvelous Akpati  
+**Model:** BAAI/bge-small-en-v1.5  
+**Status:** Completed
 
+## 1. Objective
 
-\*\*Project:\*\* Embedding Model Selection  
+The objective of Day 4 was to build and validate an embedding pipeline using the BGE Small embedding model. The pipeline was tested with the existing document corpus and query dataset.
 
-\*\*Author:\*\* Ifeanyi Marvelous Akpati  
+## 2. Implementation
 
-\*\*Date:\*\* 18 December 2026  
+The BGE model used was:
 
-\*\*Embedding Model:\*\* BAAI/bge-small-en-v1.5  
+`BAAI/bge-small-en-v1.5`
 
-\*\*Status:\*\* completed
+The implementation involved:
 
+- Loading the existing document corpus.
+- Generating document embeddings.
+- Converting user queries into embeddings.
+- Comparing query and document vectors using similarity.
+- Retrieving the top five relevant documents.
+- Measuring embedding and retrieval execution times.
+- Saving benchmark results in JSON format.
 
+## 3. Dataset
 
-\## 1. Objective
+The benchmark used the existing project dataset:
 
-
-
-The objective of Day 4 is to build a practical embedding and retrieval pipeline using the BGE embedding model.
-
-
-
-The implementation focuses on loading technical documents, converting them into numerical vectors, processing user queries and retrieving relevant documents based on semantic similarity.
-
-
-
-\## 2. Activities Completed
-
-
-
-\- Reviewed the existing BGE embedding implementation.
-
-\- Activated the Python virtual environment.
-
-\- Identified and resolved a missing pandas dependency.
-
-\- Loaded the BGE embedding model successfully.
-
-\- Loaded the existing technical document dataset.
-
-\- Generated document and query embeddings.
-
-\- Executed the retrieval benchmark.
-
-\- Evaluated the results using Recall@5.
-
-\- Saved benchmark results in JSON format.
-
-
-
-\## 3. Model Configuration
-
-
-
-| Configuration | Value |
-
-|---|---|
-
-| Model | BAAI/bge-small-en-v1.5 |
-
-| Model type | Open-source embedding model |
-
-| Vector dimensions | 384 |
-
-| Documents | 15 |
-
-| Queries | 15 |
-
-| Similarity method | Cosine similarity |
-
+| Item | Quantity |
+|---|---:|
+| Technical documents | 15 |
+| Test queries | 15 |
+| Retrieval results | Top 5 |
 | Evaluation metric | Recall@5 |
 
+## 4. Benchmark Results
 
+The benchmark was successfully executed using the BGE Small model.
 
-\## 4. Benchmark Results
-
-
-
-| Performance Metric | Result |
-
+| Metric | Result |
 |---|---:|
-
+| Model | BAAI/bge-small-en-v1.5 |
+| Documents | 15 |
+| Queries | 15 |
+| Recall@5 | 1.00 |
 | Document embedding time | 0.5991 seconds |
-
 | Query embedding time | 0.3033 seconds |
-
 | Retrieval time | 0.0592 seconds |
 
-| Recall@5 | 1.00 |
+The model achieved a Recall@5 of 1.00, meaning that all relevant documents in the test dataset were retrieved within the top five results.
 
+These results apply to the current test dataset and do not guarantee the same performance on larger datasets.
 
-
-The benchmark achieved 100% Recall@5 on the current dataset.
-
-
-
-This means that at least one relevant document was retrieved within the top five results for every test query.
-
-
-
-These results apply to the current 15-document test dataset and should not be treated as a general performance guarantee.
-
-
-
-\## 5. Dependency Issue
-
-
-
-During execution, the benchmark initially returned:
-
-
-
-`ModuleNotFoundError: No module named 'pandas'`
-
-
-
-I resolved this by installing pandas in the active Python virtual environment.
-
-
-
-The benchmark subsequently executed successfully.
-
-
-
-\## 6. Generated Results
-
-
+## 5. Results Storage
 
 The benchmark results were saved to:
 
+`results/bge_benchmark_results.json`
 
+This file stores the measured results for future comparison with hosted embedding models.
 
-`results/bge\_benchmark\_results.json`
+## 6. Challenges Encountered
 
+During implementation, I encountered a missing pandas dependency when running the benchmark.
 
+I resolved this by installing pandas in the active Python virtual environment:
 
-\## 7. Project Structure
+`python -m pip install pandas`
 
+After installation, I reran the benchmark successfully.
 
+## 7. What I Learned
 
-The implementation uses the following project directories:
+- How to generate document embeddings using BGE.
+- How to convert search queries into vectors.
+- How semantic similarity supports document retrieval.
+- How Recall@5 measures retrieval performance.
+- How to measure embedding and retrieval execution time.
+- How to save benchmark results for later comparison.
 
+## 8. Day 4 Outcome
 
+The BGE embedding benchmark executed successfully using 15 documents and 15 queries.
 
-\- `corpus/` – Stores the technical documents.
+The model achieved Recall@5 of 1.00, and the benchmark results were saved for comparison with Cohere and other embedding models.
 
-\- `models/` – Contains the BGE embedding implementation.
-
-\- `benchmark/` – Contains benchmark and retrieval scripts.
-
-\- `results/` – Stores benchmark outputs.
-
-\- `tests/` – Contains automated tests.
-
-\- `screenshots/` – Stores practical implementation evidence.
-
-
-
-\## 8. Screenshot Evidence
-
-
-
-Screenshots for Day 4 are stored in:
-
-
-
-`screenshots/day4/`
-
-
-
-Evidence will include:
-
-
-
-1\. BGE benchmark execution.
-
-2\. Successful Recall@5 result.
-
-3\. Embedding and retrieval performance metrics.
-
-4\. Generated JSON benchmark results.
-
-5\. Interactive BGE search application, once implemented and tested.
-
-
-
-\## 9. Next Activities
-
-
-
-\- Complete the reusable BGE search application.
-
-\- Test interactive document retrieval with different questions.
-
-\- Improve error handling and automated tests.
-
-\- Implement the hosted Cohere retrieval pipeline.
-
-\- Compare local and hosted embedding performance.
-
-
+**Day 4 completed successfully.**
 
 
 
@@ -567,6 +454,8 @@ The model achieved a Recall@5 score of 1.00 using 15 technical documents and 15 
 
 
 Day-4 Completed
+
+
 
 
 # Day 5 – Hosted Embedding Pipeline and Model Comparison
