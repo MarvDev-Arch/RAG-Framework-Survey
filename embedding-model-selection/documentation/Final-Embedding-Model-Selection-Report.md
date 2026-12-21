@@ -158,4 +158,4 @@ The work demonstrated how to generate embeddings locally, use a hosted embedding
 The main takeaway is that there is no single best embedding model for every workload. The right choice depends on retrieval quality, cost, input length, language support, deployment requirements, and the needs of the application.
 
 **GitHub Repository:**  
-https://github.com/MarvDev-Arch/RAG-Framework-Survey/tree/main/embedding-model-selection
+https://github.com/MarvDev-Arch/RAG-Framework-Survey/blob/main/embedding-model-selection/documentation/Final-Embedding-Model-Selection-Report.md
