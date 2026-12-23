@@ -67,18 +67,46 @@ These figures came from an earlier successful benchmark run. A later attempt to 
 
 The OpenAI embedding benchmark was attempted using `text-embedding-3-small`. The request returned a 429 error because the account had no remaining API credits. The limitation was documented, and the project continued without adding funds.
 
-## 4. Decision Guide
+## 4. Embedding Model Decision Guide
 
-The research provides guidance on selecting embedding models based on workload:
+Based on the research and benchmark results, the following recommendations can guide model selection for different workloads.
 
-- **Short-text search:** Consider models that provide good retrieval quality with low latency and manageable cost.
-- **Long-document RAG:** Consider input-length limits, retrieval quality, embedding dimensions, and processing requirements.
-- **Multilingual workloads:** Prioritise models with strong multilingual support and suitable benchmark performance.
-- **Cost-sensitive deployments:** Consider open-source models that can be self-hosted.
-- **Managed deployments:** Consider hosted models where API availability and operational convenience are important.
+### 1. English-only short-text search
+**Recommended model: BAAI/bge-small-en-v1.5**
 
-The final choice should depend on the workload, available infrastructure, quality requirements, and budget.
+BGE is a practical option for English search applications where self-hosting and manageable infrastructure requirements are important. In this project, it achieved Recall@5 of 1.00 on the standard dataset and Recall@1 of 0.80 on the five hard queries.
 
+### 2. English search with a lightweight local deployment
+**Recommended model: intfloat/e5-small-v2**
+
+E5-small-v2 is another suitable self-hosted option. It achieved Recall@5 of 1.00 and Recall@1 of 0.80 in the project benchmarks. Its measured execution times were lower than BGE in the recorded runs, although further repeated testing is needed before drawing general performance conclusions.
+
+### 3. Multilingual search and RAG
+**Candidate model: intfloat/multilingual-e5-small**
+
+This model is worth evaluating when an application needs to search content written in different languages. It was identified during the research but was not benchmarked in this project. Testing with representative languages and queries is necessary before selecting it for production.
+
+### 4. Managed embedding services
+**Candidate model: Cohere embed-v4.0**
+
+Cohere is an option for teams that prefer a hosted embedding service instead of managing the model locally. An earlier benchmark recorded Recall@5 of 1.00, but the result is provisional because a fresh run could not be completed due to an API authentication error.
+
+### 5. Workloads prioritising further quality evaluation
+**Candidate models: OpenAI and Voyage**
+
+These models can be considered for applications with demanding retrieval-quality requirements. However, they were not successfully benchmarked in this project, so no performance ranking or recommendation based on measured results can be made.
+
+### Summary
+
+| Workload | Model to consider | Deployment |
+|---|---|---|
+| English-only short-text search | BGE-small-en-v1.5 | Self-hosted |
+| English search with lightweight local deployment | E5-small-v2 | Self-hosted |
+| Multilingual search and RAG | Multilingual-E5-small | Self-hosted |
+| Managed embedding service | Cohere embed-v4.0 | Hosted |
+| Further quality evaluation | OpenAI / Voyage | Hosted |
+
+The final selection should consider retrieval quality, input length, language requirements, infrastructure, operational needs, and cost. The benchmark results in this project are based on a small test corpus and should not be treated as a guarantee of performance on large production datasets.
 ## 5. Automated Testing
 
 A focused Pytest test suite containing 15 tests was created for the retrieval benchmark.
