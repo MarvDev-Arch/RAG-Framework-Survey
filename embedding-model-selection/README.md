@@ -223,83 +223,102 @@ Specifications:
 
 
 
-# Day 3 – Practical Embedding Retrieval Benchmark
+## 3. Practical Implementation and Retrieval Benchmark
 
-## 1. Objective
+A shared technical corpus containing 15 documents and 15 standard queries was used to evaluate embedding models. The same dataset was used for BGE and E5 to support a consistent comparison.
 
-The objective was to implement a practical retrieval benchmark and compare an open-source embedding model with a hosted embedding service.
-
-## 2. Models Tested
+### 3.1 Models Tested
 
 | Model | Provider | Deployment |
 |---|---|---|
 | BAAI/bge-small-en-v1.5 | BAAI | Local |
+| intfloat/e5-small-v2 | Microsoft | Local |
 | embed-v4.0 | Cohere | Hosted API |
 
-## 3. Dataset
+### 3.2 Standard Benchmark Results
 
-- Documents: 15
-- Queries: 15
-- Retrieval method: Cosine similarity
-- Evaluation metric: Recall@5
+The standard benchmark used 15 technical documents, 15 queries, cosine similarity and Recall@5.
 
-Both models were evaluated using the same documents and queries.
-
-## 4. Benchmark Results
-
-| Metric | BGE | Cohere |
+| Metric | BGE Small | E5 Small v2 |
 |---|---:|---:|
 | Recall@5 | 1.00 | 1.00 |
-| Document embedding time | 0.5420s | 3.2191s |
-| Query embedding time | 0.2051s | 0.7884s |
-| Retrieval time | 0.0375s | 0.0284s |
+| Document embedding time | 0.5991s | 0.1897s |
+| Query embedding time | 0.3033s | 0.0914s |
+| Retrieval time | 0.0592s | 0.0161s |
 
-## 5. Observations
+Both models achieved Recall@5 of 1.00 on the standard dataset.
 
-Both models achieved 100% Recall@5 on the test dataset.
+The recorded E5 execution times were lower than BGE in this run. However, these are single-run measurements and should not be treated as proof that E5 will always be faster.
 
-BGE generated document and query embeddings faster in this experiment. Cohere had a slightly lower retrieval computation time.
+### 3.3 Hosted Model Results – Cohere
 
-BGE runs locally, while Cohere requires an API connection.
+The Cohere benchmark used `embed-v4.0`.
 
-## 6. Testing
+| Metric | Result |
+|---|---:|
+| Recall@5 | 1.00 |
+| Document embedding time | 3.2191s |
+| Query embedding time | 0.7884s |
+| Retrieval time | 0.0284s |
 
-A Pytest suite containing 15 tests was created to validate:
+These figures came from an earlier successful benchmark. A later attempt to rerun the benchmark returned a 401 Unauthorized authentication error. The results are therefore provisional and require fresh validation.
 
-- Dataset structure and completeness.
-- Unique document and query IDs.
-- Relevant document references.
-- Model identification.
-- Recall@5 values.
-- Benchmark result counts.
-- Top-five retrieval limits.
+### 3.4 Hard Query Benchmark – Recall@1
 
-## 7. Limitations
+To address the limitation of the standard dataset, five more challenging queries were created. These queries used alternative wording and less direct keyword overlap with the relevant documents.
 
-The benchmark uses a small dataset of 15 documents and 15 queries. The results are preliminary and should not be treated as proof of general model superiority.
+Both BGE and E5 were evaluated using the same five hard queries.
 
-The timing measurements were collected in one local environment and through one hosted API session. They are not a controlled latency comparison.
+| Model | Correct top-1 results | Recall@1 |
+|---|---:|---:|
+| BGE Small | 4 out of 5 | 0.80 |
+| E5 Small v2 | 4 out of 5 | 0.80 |
 
-## 8. Conclusion
+Both models achieved 80% Recall@1.
 
-The practical experiment demonstrated how local and hosted embedding models can be evaluated using the same retrieval dataset.
+#### H01 – Retrieval Ranking Analysis
 
-Both models achieved the same Recall@5 score. BGE showed faster embedding generation in this experiment, while Cohere provided hosted embedding functionality.
+The first hard query asked how an engineering team could recreate its cloud environment consistently without manually setting up every resource.
 
-A larger dataset with more challenging queries will be required for a stronger evaluation.
+The expected relevant document was `DOC003` (Terraform).
 
-## 9. Files Generated
+- BGE ranked `DOC009` first and `DOC003` second.
+- E5 ranked `DOC008` first and `DOC003` second.
 
-- corpus/documents.json
-- queries/queries.json
-- benchmark/retrieval_benchmark.py
-- benchmark/cohere_benchmark.py
-- benchmark/compare_models.py
-- results/bge_benchmark_results.json
-- results/cohere_benchmark_results.json
-- results/model_comparison.json
-- results/model_comparison.csv
-- tests/test_retrieval_benchmark.py
+Both models retrieved the correct Terraform document at rank two but did not place it first.
+
+This result shows why Recall@1 is useful alongside Recall@5: it helps identify cases where the correct document is retrieved but is not ranked as the most relevant result.
+
+### 3.5 Benchmark Observations
+
+- BGE and E5 both achieved Recall@5 of 1.00 on the standard dataset.
+- Both achieved Recall@1 of 0.80 on the five hard queries.
+- E5 recorded lower embedding and retrieval times in the measured run, but repeated testing is needed for a reliable performance comparison.
+- Cohere previously achieved Recall@5 of 1.00, but its result requires fresh validation.
+- The hard-query experiment exposed a ranking weakness that was not apparent from the standard Recall@5 result.
+
+### 3.6 Limitations
+
+The benchmark uses a small dataset of 15 documents, 15 standard queries and five hard queries. The results are preliminary and should not be treated as proof of general model superiority.
+
+Timing measurements were collected in one environment and are not based on repeated controlled experiments. Cohere's earlier results could not be freshly reproduced because of an authentication error.
+
+OpenAI's benchmark was attempted using `text-embedding-3-small`, but the request returned a 429 error because the account had no remaining API credits.
+
+### 3.7 Conclusion
+
+The practical experiments provided a comparison of two locally running embedding models, BGE and E5, alongside an earlier hosted Cohere benchmark.
+
+BGE and E5 achieved the same Recall@5 and Recall@1 scores in the respective tests. The hard-query experiment also showed that both models can retrieve a relevant document without necessarily ranking it first.
+
+A larger corpus, more challenging queries and repeated performance measurements would provide stronger evidence for production model selection.
+
+
+<img width="1917" height="1077" alt="01-e5-benchmark-execution" src="https://github.com/user-attachments/assets/7d933f05-a200-425c-88cd-e69cdbe7c186" />
+01-e5-benchmark-execution
+<img width="1917" height="1077" alt="07-hard-query-bge-e5-recall-at-" src="https://github.com/user-attachments/assets/ee0a08fa-aa92-4c97-98cc-bc659274ec15" />
+07-hard-query-bge-e5-recall-at-
+
 
 
 
